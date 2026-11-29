@@ -487,38 +487,6 @@
   "run_history": [
     {
       "discovered": 74,
-      "finished_at": "2026-11-08T00:52:32.525303+00:00",
-      "game_selection_reasons": {
-        "already_posted": 2,
-        "game_source_duplicates": 0,
-        "not_game_story": 132,
-        "quality_low": 3,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 8,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 19,
-        "eligible": 1,
-        "missing_published": 2,
-        "quality_low": 16,
-        "selected": 0,
-        "stale": 94,
-        "story_already_posted": 1
-      },
-      "sources_failed": 3,
-      "sources_ok": 5,
-      "standalone_selected": 0,
-      "started_at": "2026-11-08T00:52:11.282103+00:00",
-      "status": "completed"
-    },
-    {
-      "discovered": 74,
       "finished_at": "2026-11-08T07:37:33.111441+00:00",
       "game_selection_reasons": {
         "already_posted": 2,
@@ -3046,6 +3014,34 @@
       "sources_ok": 2,
       "standalone_selected": 0,
       "started_at": "2026-11-28T22:32:41.739919+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 25,
+      "finished_at": "2026-11-29T02:30:40.558703+00:00",
+      "game_selection_reasons": {
+        "game_source_duplicates": 0,
+        "not_game_story": 144,
+        "quality_low": 2,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 2,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 46,
+        "quality_low": 16,
+        "selected": 0,
+        "stale": 82
+      },
+      "sources_failed": 6,
+      "sources_ok": 2,
+      "standalone_selected": 0,
+      "started_at": "2026-11-29T02:30:19.838281+00:00",
       "status": "completed"
     }
   ]
