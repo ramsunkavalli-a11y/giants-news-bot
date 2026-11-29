@@ -486,38 +486,6 @@
   },
   "run_history": [
     {
-      "discovered": 74,
-      "finished_at": "2026-11-08T13:46:24.712212+00:00",
-      "game_selection_reasons": {
-        "already_posted": 2,
-        "game_source_duplicates": 0,
-        "not_game_story": 132,
-        "quality_low": 3,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 8,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 19,
-        "eligible": 1,
-        "missing_published": 2,
-        "quality_low": 16,
-        "selected": 0,
-        "stale": 94,
-        "story_already_posted": 1
-      },
-      "sources_failed": 3,
-      "sources_ok": 5,
-      "standalone_selected": 0,
-      "started_at": "2026-11-08T13:46:11.747659+00:00",
-      "status": "completed"
-    },
-    {
       "discovered": 50,
       "finished_at": "2026-11-08T20:41:24.731089+00:00",
       "game_selection_reasons": {
@@ -3038,6 +3006,34 @@
       "sources_ok": 2,
       "standalone_selected": 0,
       "started_at": "2026-11-29T08:57:30.785296+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 25,
+      "finished_at": "2026-11-29T15:48:29.341113+00:00",
+      "game_selection_reasons": {
+        "game_source_duplicates": 0,
+        "not_game_story": 145,
+        "quality_low": 1,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 2,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 46,
+        "quality_low": 17,
+        "selected": 0,
+        "stale": 82
+      },
+      "sources_failed": 6,
+      "sources_ok": 2,
+      "standalone_selected": 0,
+      "started_at": "2026-11-29T15:47:56.824078+00:00",
       "status": "completed"
     }
   ]
