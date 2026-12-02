@@ -2,15 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "Alex Pavlovic",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-11T02:03:49.475504+00:00",
-      "source": "NBC Sports Bay Area",
-      "title": "Giants, Harrison Bader close to resolving contract dispute from scooter accident",
-      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/harrison-bader-contract-dispute-accident-buster-posey/1979033/"
-    },
-    {
       "author": "Maria Guardado",
       "game_key": "",
       "kind": "standalone",
@@ -441,6 +432,24 @@
       "source": "San Francisco Standard",
       "title": "He cast the vote that saved baseball in 1995. Here’s his 2027 lockout forecast",
       "url": "https://sfstandard.com/2026/12/01/mlb-lockout-strike-bill-gould-2027-forecast/"
+    },
+    {
+      "author": "Alex Pavlovic",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-02T04:49:16.979959+00:00",
+      "source": "NBC Sports Bay Area",
+      "title": "Giants trade right-hander Carson Seymour to Blue Jays for Triple-A lefty",
+      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/carson-seymour-trade-blue-jays/1984804/"
+    },
+    {
+      "author": "Maria Guardado",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-02T04:49:19.349953+00:00",
+      "source": "MLB.com",
+      "title": "New Giant Jansen eager to chase 500th save, mentor SF's younger relievers",
+      "url": "https://www.mlb.com/giants/news/kenley-jansen-introduced-by-giants"
     }
   ],
   "posted_urls": {
@@ -467,12 +476,13 @@
     "https://www.mlb.com/giants/news/henry-lalane-settling-in-with-giants": "2026-11-18T16:38:36.662607+00:00",
     "https://www.mlb.com/giants/news/james-rowson-giants-offensive-coordinator": "2026-11-11T22:55:51.051244+00:00",
     "https://www.mlb.com/giants/news/james-rowson-hired-giants-offensive-coordinator": "2026-11-14T02:35:10.522869+00:00",
+    "https://www.mlb.com/giants/news/kenley-jansen-introduced-by-giants": "2026-12-02T04:49:19.349953+00:00",
     "https://www.mlb.com/giants/news/randy-rodriguez-s-arizona-fall-league-stint-cut-short": "2026-11-11T15:30:29.014329+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/baseball-america-prospects-ranking/1981726/": "2026-11-21T03:20:38.698722+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-baseball-hall-fame-ballot/1980653/": "2026-11-17T00:23:53.058638+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-free-agency-pitching-rotation/1979815/": "2026-11-14T02:35:12.869319+00:00",
+    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/carson-seymour-trade-blue-jays/1984804/": "2026-12-02T04:49:16.979959+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/christian-koss-henry-lalane-rule-5-draft/1981034/": "2026-11-18T03:46:37.493509+00:00",
-    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/harrison-bader-contract-dispute-accident-buster-posey/1979033/": "2026-11-11T02:03:49.475504+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-free-agency-bullpen-analysis/1984304/": "2026-11-30T10:06:43.384569+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/logan-webb-open-trade-offers-report/1981898/": "2026-11-22T21:56:22.937100+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/offensive-coordinator-james-rowson-analysis/1979836/": "2026-11-13T22:05:36.714727+00:00",
@@ -495,68 +505,6 @@
     "https://www.sfgate.com/giants/article/pablo-sandoval-grand-slam-send-off-22533425.php": "2026-11-17T00:23:50.353737+00:00"
   },
   "run_history": [
-    {
-      "discovered": 79,
-      "finished_at": "2026-11-10T21:53:30.139912+00:00",
-      "game_selection_reasons": {
-        "already_posted": 2,
-        "game_source_duplicates": 0,
-        "not_game_story": 133,
-        "quality_low": 3,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 7,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 23,
-        "missing_published": 2,
-        "quality_low": 18,
-        "selected": 0,
-        "stale": 90
-      },
-      "sources_failed": 4,
-      "sources_ok": 4,
-      "standalone_selected": 0,
-      "started_at": "2026-11-10T21:53:10.793910+00:00",
-      "status": "completed"
-    },
-    {
-      "discovered": 103,
-      "finished_at": "2026-11-11T02:03:50.278257+00:00",
-      "game_selection_reasons": {
-        "already_posted": 2,
-        "game_source_duplicates": 0,
-        "not_game_story": 133,
-        "quality_low": 3,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 7,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 23,
-        "eligible": 2,
-        "missing_published": 1,
-        "quality_low": 18,
-        "selected": 1,
-        "source_cap_cluster": 1,
-        "stale": 89
-      },
-      "sources_failed": 3,
-      "sources_ok": 5,
-      "standalone_selected": 1,
-      "started_at": "2026-11-11T02:03:05.954224+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 103,
       "finished_at": "2026-11-11T11:16:51.536257+00:00",
@@ -3008,6 +2956,39 @@
       "sources_ok": 6,
       "standalone_selected": 1,
       "started_at": "2026-12-01T21:41:16.817500+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 123,
+      "finished_at": "2026-12-02T04:49:20.174908+00:00",
+      "game_selection_reasons": {
+        "game_source_duplicates": 0,
+        "not_game_story": 149,
+        "quality_low": 1,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 40,
+        "eligible": 10,
+        "missing_published": 3,
+        "quality_low": 18,
+        "selected": 2,
+        "source_cap_cluster": 1,
+        "stale": 78,
+        "story_already_posted": 6,
+        "story_duplicate": 1
+      },
+      "sources_failed": 2,
+      "sources_ok": 6,
+      "standalone_selected": 2,
+      "started_at": "2026-12-02T04:49:00.736967+00:00",
       "status": "completed"
     }
   ]
