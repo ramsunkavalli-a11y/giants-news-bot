@@ -2,24 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "Maria Guardado",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-11T11:16:48.602694+00:00",
-      "source": "MLB.com",
-      "title": "Giants, Bader nearing resolution of contract dispute over July scooter crash",
-      "url": "https://www.mlb.com/giants/news/harrison-bader-giants-close-to-resolving-dispute-over-scooter-crash"
-    },
-    {
-      "author": "Dan Dempster",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-11T11:16:50.733540+00:00",
-      "source": "NBC Sports Bay Area",
-      "title": "U.S. Postal Service to release stamp honoring Giants legend Willie Mays in 2027",
-      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/usps-stamp-willie-mays-black-heritage/1979012/"
-    },
-    {
       "author": "John Shea",
       "game_key": "",
       "kind": "standalone",
@@ -450,6 +432,24 @@
       "source": "MLB.com",
       "title": "New Giant Jansen eager to chase 500th save, mentor SF's younger relievers",
       "url": "https://www.mlb.com/giants/news/kenley-jansen-introduced-by-giants"
+    },
+    {
+      "author": "John Shea",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-02T14:02:36.712958+00:00",
+      "source": "San Francisco Standard",
+      "title": "The Giants signed Kenley Jansen for $9 million. Two hours later, he went after MLB owners",
+      "url": "https://sfstandard.com/2026/12/02/kenley-jansen-sf-giants-lockout-owners/"
+    },
+    {
+      "author": "Alex Pavlovic",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-02T14:02:38.922749+00:00",
+      "source": "NBC Sports Bay Area",
+      "title": "Why former Dodgers star closer Kenley Jansen is excited to join rival Giants",
+      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-join-rival-free-agency/1984747/"
     }
   ],
   "posted_urls": {
@@ -465,6 +465,7 @@
     "https://sfstandard.com/2026/11/24/logan-webb-sf-giants-trade-offers/": "2026-11-26T04:15:25.581786+00:00",
     "https://sfstandard.com/2026/11/30/kenley-jansen-sf-giants-2027-closer/": "2026-12-01T07:10:13.135366+00:00",
     "https://sfstandard.com/2026/12/01/mlb-lockout-strike-bill-gould-2027-forecast/": "2026-12-01T21:41:38.624970+00:00",
+    "https://sfstandard.com/2026/12/02/kenley-jansen-sf-giants-lockout-owners/": "2026-12-02T14:02:36.712958+00:00",
     "https://sfstandard.com/section-415/2026/11/17/sf-giants-buster-posey-podcast/": "2026-11-17T23:37:02.291140+00:00",
     "https://www.mlb.com/giants/news/brian-sabean-hall-of-fame-case": "2026-11-21T15:30:07.827081+00:00",
     "https://www.mlb.com/giants/news/bruce-bochy-baseball-hall-of-fame-case": "2026-11-14T20:52:48.560493+00:00",
@@ -472,7 +473,6 @@
     "https://www.mlb.com/giants/news/camilo-doval-giants-contract-christian-koss-traded-to-rays": "2026-11-21T03:20:33.422284+00:00",
     "https://www.mlb.com/giants/news/giants-henry-lalane-prospects-40-man-roster": "2026-11-18T03:46:43.013564+00:00",
     "https://www.mlb.com/giants/news/giants-prospects-visit-boys-and-girls-club-san-francisco": "2026-11-25T13:16:22.419299+00:00",
-    "https://www.mlb.com/giants/news/harrison-bader-giants-close-to-resolving-dispute-over-scooter-crash": "2026-11-11T11:16:48.602694+00:00",
     "https://www.mlb.com/giants/news/henry-lalane-settling-in-with-giants": "2026-11-18T16:38:36.662607+00:00",
     "https://www.mlb.com/giants/news/james-rowson-giants-offensive-coordinator": "2026-11-11T22:55:51.051244+00:00",
     "https://www.mlb.com/giants/news/james-rowson-hired-giants-offensive-coordinator": "2026-11-14T02:35:10.522869+00:00",
@@ -484,6 +484,7 @@
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/carson-seymour-trade-blue-jays/1984804/": "2026-12-02T04:49:16.979959+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/christian-koss-henry-lalane-rule-5-draft/1981034/": "2026-11-18T03:46:37.493509+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-free-agency-bullpen-analysis/1984304/": "2026-11-30T10:06:43.384569+00:00",
+    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-join-rival-free-agency/1984747/": "2026-12-02T14:02:38.922749+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/logan-webb-open-trade-offers-report/1981898/": "2026-11-22T21:56:22.937100+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/offensive-coordinator-james-rowson-analysis/1979836/": "2026-11-13T22:05:36.714727+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/rafael-devers-trade-report-padres/1984518/": "2026-12-01T07:10:09.892896+00:00",
@@ -492,7 +493,6 @@
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/ryan-walker-trade-milwaukee-brewers/1980367/": "2026-11-16T01:19:44.872621+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/tony-vitello-coaching-staff-changes/1979167/": "2026-11-11T22:55:54.714085+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/tony-vitello-james-rowson-new-hitting-philosophy/1982924/": "2026-11-25T00:59:24.362897+00:00",
-    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/usps-stamp-willie-mays-black-heritage/1979012/": "2026-11-11T11:16:50.733540+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/willy-adames-buster-posey-reaction/1979283/": "2026-11-12T03:13:05.104767+00:00",
     "https://www.nytimes.com/athletic/7748522/2026/11/30/kenley-jansen-sf-giants-free-agent-contract/": "2026-11-30T10:06:41.240891+00:00",
     "https://www.nytimes.com/athletic/7772204/2026/11/11/buster-posey-giants-offseason-general-managers-meetings/": "2026-11-11T15:30:26.865202+00:00",
@@ -505,37 +505,6 @@
     "https://www.sfgate.com/giants/article/pablo-sandoval-grand-slam-send-off-22533425.php": "2026-11-17T00:23:50.353737+00:00"
   },
   "run_history": [
-    {
-      "discovered": 103,
-      "finished_at": "2026-11-11T11:16:51.536257+00:00",
-      "game_selection_reasons": {
-        "already_posted": 2,
-        "game_source_duplicates": 0,
-        "not_game_story": 133,
-        "quality_low": 3,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 7,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 24,
-        "eligible": 2,
-        "missing_published": 1,
-        "quality_low": 17,
-        "selected": 2,
-        "stale": 89
-      },
-      "sources_failed": 3,
-      "sources_ok": 5,
-      "standalone_selected": 2,
-      "started_at": "2026-11-11T11:16:25.532185+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 103,
       "finished_at": "2026-11-11T15:30:29.817750+00:00",
@@ -2989,6 +2958,39 @@
       "sources_ok": 6,
       "standalone_selected": 2,
       "started_at": "2026-12-02T04:49:00.736967+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 106,
+      "finished_at": "2026-12-02T14:02:39.726177+00:00",
+      "game_selection_reasons": {
+        "game_source_duplicates": 0,
+        "not_game_story": 132,
+        "quality_low": 1,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 32,
+        "deferred_for_breaking_news": 2,
+        "eligible": 8,
+        "missing_published": 3,
+        "quality_low": 11,
+        "selected": 2,
+        "stale": 76,
+        "story_already_posted": 5,
+        "story_duplicate": 1
+      },
+      "sources_failed": 2,
+      "sources_ok": 6,
+      "standalone_selected": 2,
+      "started_at": "2026-12-02T14:02:09.301935+00:00",
       "status": "completed"
     }
   ]
