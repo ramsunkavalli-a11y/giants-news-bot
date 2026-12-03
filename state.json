@@ -2,33 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "Maria Guardado",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-11T22:55:51.051244+00:00",
-      "source": "MLB.com",
-      "title": "Reports: Giants to hire Rowson as offensive coordinator",
-      "url": "https://www.mlb.com/giants/news/james-rowson-giants-offensive-coordinator"
-    },
-    {
-      "author": "",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-11T22:55:52.119473+00:00",
-      "source": "The Athletic",
-      "title": "Yankees expect James Rowson to leave for Giants' hitting coach job: Source",
-      "url": "https://www.nytimes.com/athletic/7773594/2026/11/11/james-rowson-yankees-giants-hitting-coach-job/"
-    },
-    {
-      "author": "Alex Pavlovic",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-11T22:55:54.714085+00:00",
-      "source": "NBC Sports Bay Area",
-      "title": "Giants working through an offseason reshuffle to Tony Vitello's coaching staff",
-      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/tony-vitello-coaching-staff-changes/1979167/"
-    },
-    {
       "author": "Alex Pavlovic",
       "game_key": "",
       "kind": "standalone",
@@ -423,6 +396,24 @@
       "source": "NBC Sports Bay Area",
       "title": "Why former Dodgers star closer Kenley Jansen is excited to join rival Giants",
       "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-join-rival-free-agency/1984747/"
+    },
+    {
+      "author": "Alex Simon",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-03T02:48:06.253593+00:00",
+      "source": "SFGATE",
+      "title": "SF Giants confirm closure of on-site restaurant 58 Social",
+      "url": "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php"
+    },
+    {
+      "author": "Alex Pavlovic",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-03T02:48:08.567257+00:00",
+      "source": "NBC Sports Bay Area",
+      "title": "Where Giants' roster needs stand as MLB enters unclear waters with lockout",
+      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-mlb-lockout-analysis/1985077/"
     }
   ],
   "posted_urls": {
@@ -446,12 +437,12 @@
     "https://www.mlb.com/giants/news/giants-henry-lalane-prospects-40-man-roster": "2026-11-18T03:46:43.013564+00:00",
     "https://www.mlb.com/giants/news/giants-prospects-visit-boys-and-girls-club-san-francisco": "2026-11-25T13:16:22.419299+00:00",
     "https://www.mlb.com/giants/news/henry-lalane-settling-in-with-giants": "2026-11-18T16:38:36.662607+00:00",
-    "https://www.mlb.com/giants/news/james-rowson-giants-offensive-coordinator": "2026-11-11T22:55:51.051244+00:00",
     "https://www.mlb.com/giants/news/james-rowson-hired-giants-offensive-coordinator": "2026-11-14T02:35:10.522869+00:00",
     "https://www.mlb.com/giants/news/kenley-jansen-introduced-by-giants": "2026-12-02T04:49:19.349953+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/baseball-america-prospects-ranking/1981726/": "2026-11-21T03:20:38.698722+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-baseball-hall-fame-ballot/1980653/": "2026-11-17T00:23:53.058638+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-free-agency-pitching-rotation/1979815/": "2026-11-14T02:35:12.869319+00:00",
+    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-mlb-lockout-analysis/1985077/": "2026-12-03T02:48:08.567257+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/carson-seymour-trade-blue-jays/1984804/": "2026-12-02T04:49:16.979959+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/christian-koss-henry-lalane-rule-5-draft/1981034/": "2026-11-18T03:46:37.493509+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-free-agency-bullpen-analysis/1984304/": "2026-11-30T10:06:43.384569+00:00",
@@ -462,50 +453,18 @@
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/randy-rodriguez-update-buster-posey/1980937/": "2026-11-17T23:37:04.741433+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/ryan-walker-camilo-doval-roster-decisions/1979462/": "2026-11-12T22:24:32.864240+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/ryan-walker-trade-milwaukee-brewers/1980367/": "2026-11-16T01:19:44.872621+00:00",
-    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/tony-vitello-coaching-staff-changes/1979167/": "2026-11-11T22:55:54.714085+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/tony-vitello-james-rowson-new-hitting-philosophy/1982924/": "2026-11-25T00:59:24.362897+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/willy-adames-buster-posey-reaction/1979283/": "2026-11-12T03:13:05.104767+00:00",
     "https://www.nytimes.com/athletic/7748522/2026/11/30/kenley-jansen-sf-giants-free-agent-contract/": "2026-11-30T10:06:41.240891+00:00",
-    "https://www.nytimes.com/athletic/7773594/2026/11/11/james-rowson-yankees-giants-hitting-coach-job/": "2026-11-11T22:55:52.119473+00:00",
     "https://www.nytimes.com/athletic/7776825/2026/11/12/sf-giants-free-agent-strategy-david-bednar-adrian-morejon/": "2026-11-12T22:24:30.687369+00:00",
     "https://www.nytimes.com/athletic/7780569/2026/11/14/giants-hire-james-rowson-offensive-coordinator/": "2026-11-16T01:19:45.795319+00:00",
     "https://www.nytimes.com/athletic/7788851/2026/11/17/pablo-sandoval-mlb-hall-of-fame-sf-giants/": "2026-11-17T16:59:27.216850+00:00",
     "https://www.nytimes.com/athletic/7801137/2026/11/21/sf-giants-logan-webb-trade-offers-mlb-offseason/": "2026-11-22T01:29:51.847206+00:00",
     "https://www.sfgate.com/giants/article/giants-casey-schmitt-trade-22537901.php": "2026-11-18T23:00:50.725965+00:00",
-    "https://www.sfgate.com/giants/article/pablo-sandoval-grand-slam-send-off-22533425.php": "2026-11-17T00:23:50.353737+00:00"
+    "https://www.sfgate.com/giants/article/pablo-sandoval-grand-slam-send-off-22533425.php": "2026-11-17T00:23:50.353737+00:00",
+    "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 103,
-      "finished_at": "2026-11-11T22:55:55.516826+00:00",
-      "game_selection_reasons": {
-        "already_posted": 2,
-        "game_source_duplicates": 0,
-        "not_game_story": 135,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 6,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 28,
-        "eligible": 3,
-        "missing_published": 2,
-        "quality_low": 17,
-        "selected": 3,
-        "stale": 85
-      },
-      "sources_failed": 3,
-      "sources_ok": 5,
-      "standalone_selected": 3,
-      "started_at": "2026-11-11T22:55:30.844018+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 103,
       "finished_at": "2026-11-12T03:13:09.185740+00:00",
@@ -2962,6 +2921,38 @@
       "sources_ok": 6,
       "standalone_selected": 0,
       "started_at": "2026-12-02T17:41:37.103189+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 105,
+      "finished_at": "2026-12-03T02:48:09.370239+00:00",
+      "game_selection_reasons": {
+        "game_source_duplicates": 0,
+        "not_game_story": 131,
+        "quality_low": 1,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 30,
+        "deferred_for_breaking_news": 2,
+        "eligible": 8,
+        "missing_published": 4,
+        "quality_low": 11,
+        "selected": 2,
+        "stale": 76,
+        "story_already_posted": 6
+      },
+      "sources_failed": 2,
+      "sources_ok": 6,
+      "standalone_selected": 2,
+      "started_at": "2026-12-03T02:47:50.141412+00:00",
       "status": "completed"
     }
   ]
