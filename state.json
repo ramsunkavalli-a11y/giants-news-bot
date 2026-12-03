@@ -387,6 +387,15 @@
       "source": "NBC Sports Bay Area",
       "title": "Where Giants' roster needs stand as MLB enters unclear waters with lockout",
       "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-mlb-lockout-analysis/1985077/"
+    },
+    {
+      "author": "",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-03T21:40:27.191116+00:00",
+      "source": "The Athletic",
+      "title": "The Giants' last baseball move before the lockout was a fun one, at least",
+      "url": "https://www.nytimes.com/athletic/7834446/2026/12/03/sf-giants-brendan-cellucci-bullpen-construction/"
     }
   ],
   "posted_urls": {
@@ -430,6 +439,7 @@
     "https://www.nytimes.com/athletic/7780569/2026/11/14/giants-hire-james-rowson-offensive-coordinator/": "2026-11-16T01:19:45.795319+00:00",
     "https://www.nytimes.com/athletic/7788851/2026/11/17/pablo-sandoval-mlb-hall-of-fame-sf-giants/": "2026-11-17T16:59:27.216850+00:00",
     "https://www.nytimes.com/athletic/7801137/2026/11/21/sf-giants-logan-webb-trade-offers-mlb-offseason/": "2026-11-22T01:29:51.847206+00:00",
+    "https://www.nytimes.com/athletic/7834446/2026/12/03/sf-giants-brendan-cellucci-bullpen-construction/": "2026-12-03T21:40:27.191116+00:00",
     "https://www.sfgate.com/giants/article/giants-casey-schmitt-trade-22537901.php": "2026-11-18T23:00:50.725965+00:00",
     "https://www.sfgate.com/giants/article/pablo-sandoval-grand-slam-send-off-22533425.php": "2026-11-17T00:23:50.353737+00:00",
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
@@ -2895,6 +2905,38 @@
       "sources_ok": 6,
       "standalone_selected": 0,
       "started_at": "2026-12-03T18:23:08.650022+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 105,
+      "finished_at": "2026-12-03T21:40:27.994187+00:00",
+      "game_selection_reasons": {
+        "game_source_duplicates": 0,
+        "not_game_story": 131,
+        "quality_low": 1,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 30,
+        "deferred_for_breaking_news": 2,
+        "eligible": 5,
+        "missing_published": 5,
+        "quality_low": 11,
+        "selected": 1,
+        "stale": 78,
+        "story_already_posted": 4
+      },
+      "sources_failed": 2,
+      "sources_ok": 6,
+      "standalone_selected": 1,
+      "started_at": "2026-12-03T21:40:10.237477+00:00",
       "status": "completed"
     }
   ]
