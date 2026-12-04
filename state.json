@@ -2,33 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "Grant Brisbee",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-12T22:24:30.687369+00:00",
-      "source": "The Athletic",
-      "title": "The Giants plan to avoid free agents with qualifying offers. Is that the right call?",
-      "url": "https://www.nytimes.com/athletic/7776825/2026/11/12/sf-giants-free-agent-strategy-david-bednar-adrian-morejon/"
-    },
-    {
-      "author": "Alex Pavlovic",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-12T22:24:32.864240+00:00",
-      "source": "NBC Sports Bay Area",
-      "title": "Giants notes: Ryan Walker at career ‘crossroads;' Camilo Doval decision looming",
-      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/ryan-walker-camilo-doval-roster-decisions/1979462/"
-    },
-    {
-      "author": "John Shea",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-13T02:45:45.827317+00:00",
-      "source": "San Francisco Standard",
-      "title": "5 issues the Giants’ first ‘offensive coordinator’ must address in 2027",
-      "url": "https://sfstandard.com/2026/11/12/james-rowson-sf-giants-offensive-coordinator/"
-    },
-    {
       "author": "Alex Pavlovic",
       "game_key": "",
       "kind": "standalone",
@@ -396,11 +369,28 @@
       "source": "The Athletic",
       "title": "The Giants' last baseball move before the lockout was a fun one, at least",
       "url": "https://www.nytimes.com/athletic/7834446/2026/12/03/sf-giants-brendan-cellucci-bullpen-construction/"
+    },
+    {
+      "author": "",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-04T04:38:45.759541+00:00",
+      "source": "The Athletic",
+      "title": "Giants sign former AL saves leader Carlos Estévez to minor-league contract",
+      "url": "https://www.nytimes.com/athletic/7835108/2026/12/03/sf-giants-carlos-estevez/"
+    },
+    {
+      "author": "Kerry Crowley",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-04T04:38:48.490884+00:00",
+      "source": "San Francisco Standard",
+      "title": "‘Section 415’ podcast: What we learned about the Giants before the MLB lockout",
+      "url": "https://sfstandard.com/section-415/2026/12/03/section-415-podcast-learned-giants-mlb-lockout/"
     }
   ],
   "posted_urls": {
     "https://blogs.fangraphs.com/2027-contemporary-baseball-era-committee-candidate-brian-sabean/": "2026-11-17T00:23:49.436708+00:00",
-    "https://sfstandard.com/2026/11/12/james-rowson-sf-giants-offensive-coordinator/": "2026-11-13T02:45:45.827317+00:00",
     "https://sfstandard.com/2026/11/17/sf-giants-rule-5-protection-henry-lalane/": "2026-11-18T03:46:40.472088+00:00",
     "https://sfstandard.com/2026/11/17/tony-vitello-sf-giants-manager-2027-changes/": "2026-11-17T16:59:31.078227+00:00",
     "https://sfstandard.com/2026/11/19/dalton-wentz-sf-giants-prospect-fall-star/": "2026-11-19T16:41:59.060715+00:00",
@@ -410,6 +400,7 @@
     "https://sfstandard.com/2026/12/01/mlb-lockout-strike-bill-gould-2027-forecast/": "2026-12-01T21:41:38.624970+00:00",
     "https://sfstandard.com/2026/12/02/kenley-jansen-sf-giants-lockout-owners/": "2026-12-02T14:02:36.712958+00:00",
     "https://sfstandard.com/section-415/2026/11/17/sf-giants-buster-posey-podcast/": "2026-11-17T23:37:02.291140+00:00",
+    "https://sfstandard.com/section-415/2026/12/03/section-415-podcast-learned-giants-mlb-lockout/": "2026-12-04T04:38:48.490884+00:00",
     "https://www.mlb.com/giants/news/brian-sabean-hall-of-fame-case": "2026-11-21T15:30:07.827081+00:00",
     "https://www.mlb.com/giants/news/bruce-bochy-baseball-hall-of-fame-case": "2026-11-14T20:52:48.560493+00:00",
     "https://www.mlb.com/giants/news/buster-posey-hall-of-fame-case": "2026-11-17T04:41:15.725779+00:00",
@@ -431,83 +422,19 @@
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/offensive-coordinator-james-rowson-analysis/1979836/": "2026-11-13T22:05:36.714727+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/rafael-devers-trade-report-padres/1984518/": "2026-12-01T07:10:09.892896+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/randy-rodriguez-update-buster-posey/1980937/": "2026-11-17T23:37:04.741433+00:00",
-    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/ryan-walker-camilo-doval-roster-decisions/1979462/": "2026-11-12T22:24:32.864240+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/ryan-walker-trade-milwaukee-brewers/1980367/": "2026-11-16T01:19:44.872621+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/tony-vitello-james-rowson-new-hitting-philosophy/1982924/": "2026-11-25T00:59:24.362897+00:00",
     "https://www.nytimes.com/athletic/7748522/2026/11/30/kenley-jansen-sf-giants-free-agent-contract/": "2026-11-30T10:06:41.240891+00:00",
-    "https://www.nytimes.com/athletic/7776825/2026/11/12/sf-giants-free-agent-strategy-david-bednar-adrian-morejon/": "2026-11-12T22:24:30.687369+00:00",
     "https://www.nytimes.com/athletic/7780569/2026/11/14/giants-hire-james-rowson-offensive-coordinator/": "2026-11-16T01:19:45.795319+00:00",
     "https://www.nytimes.com/athletic/7788851/2026/11/17/pablo-sandoval-mlb-hall-of-fame-sf-giants/": "2026-11-17T16:59:27.216850+00:00",
     "https://www.nytimes.com/athletic/7801137/2026/11/21/sf-giants-logan-webb-trade-offers-mlb-offseason/": "2026-11-22T01:29:51.847206+00:00",
     "https://www.nytimes.com/athletic/7834446/2026/12/03/sf-giants-brendan-cellucci-bullpen-construction/": "2026-12-03T21:40:27.191116+00:00",
+    "https://www.nytimes.com/athletic/7835108/2026/12/03/sf-giants-carlos-estevez/": "2026-12-04T04:38:45.759541+00:00",
     "https://www.sfgate.com/giants/article/giants-casey-schmitt-trade-22537901.php": "2026-11-18T23:00:50.725965+00:00",
     "https://www.sfgate.com/giants/article/pablo-sandoval-grand-slam-send-off-22533425.php": "2026-11-17T00:23:50.353737+00:00",
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 108,
-      "finished_at": "2026-11-12T22:24:33.667635+00:00",
-      "game_selection_reasons": {
-        "already_posted": 2,
-        "game_source_duplicates": 0,
-        "not_game_story": 137,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 6,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 34,
-        "eligible": 2,
-        "missing_published": 3,
-        "quality_low": 17,
-        "selected": 2,
-        "stale": 81
-      },
-      "sources_failed": 2,
-      "sources_ok": 6,
-      "standalone_selected": 2,
-      "started_at": "2026-11-12T22:23:52.208243+00:00",
-      "status": "completed"
-    },
-    {
-      "discovered": 107,
-      "finished_at": "2026-11-13T02:45:46.631544+00:00",
-      "game_selection_reasons": {
-        "already_posted": 2,
-        "game_source_duplicates": 0,
-        "not_game_story": 135,
-        "quality_low": 3,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 6,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 35,
-        "eligible": 2,
-        "missing_published": 1,
-        "quality_low": 17,
-        "selected": 1,
-        "stale": 80,
-        "story_already_posted": 1
-      },
-      "sources_failed": 2,
-      "sources_ok": 6,
-      "standalone_selected": 1,
-      "started_at": "2026-11-13T02:45:11.036552+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 107,
       "finished_at": "2026-11-13T11:18:54.555546+00:00",
@@ -2937,6 +2864,39 @@
       "sources_ok": 6,
       "standalone_selected": 1,
       "started_at": "2026-12-03T21:40:10.237477+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 101,
+      "finished_at": "2026-12-04T04:38:49.293712+00:00",
+      "game_selection_reasons": {
+        "eligible_game_story": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 126,
+        "quality_low": 1,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 1
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 29,
+        "deferred_for_breaking_news": 2,
+        "eligible": 5,
+        "missing_published": 5,
+        "quality_low": 7,
+        "selected": 2,
+        "stale": 79,
+        "story_already_posted": 3
+      },
+      "sources_failed": 2,
+      "sources_ok": 6,
+      "standalone_selected": 2,
+      "started_at": "2026-12-04T04:38:24.690614+00:00",
       "status": "completed"
     }
   ]
