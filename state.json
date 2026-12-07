@@ -360,6 +360,15 @@
       "source": "NBC Sports Bay Area",
       "title": "Ex-Giants managers Bruce Bochy, Dusty Baker unanimously elected to Hall of Fame",
       "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/bruce-bochy-dusty-baker-hall-of-fame/1986272/"
+    },
+    {
+      "author": "Maria Guardado and Anthony Castrovince",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-07T10:05:05.121287+00:00",
+      "source": "MLB.com",
+      "title": "Four-time World Series champ Bochy earns spot in Cooperstown",
+      "url": "https://www.mlb.com/giants/news/bruce-bochy-elected-to-national-baseball-hall-of-fame"
     }
   ],
   "posted_urls": {
@@ -376,6 +385,7 @@
     "https://sfstandard.com/section-415/2026/11/17/sf-giants-buster-posey-podcast/": "2026-11-17T23:37:02.291140+00:00",
     "https://sfstandard.com/section-415/2026/12/03/section-415-podcast-learned-giants-mlb-lockout/": "2026-12-04T04:38:48.490884+00:00",
     "https://www.mlb.com/giants/news/brian-sabean-hall-of-fame-case": "2026-11-21T15:30:07.827081+00:00",
+    "https://www.mlb.com/giants/news/bruce-bochy-elected-to-national-baseball-hall-of-fame": "2026-12-07T10:05:05.121287+00:00",
     "https://www.mlb.com/giants/news/buster-posey-hall-of-fame-case": "2026-11-17T04:41:15.725779+00:00",
     "https://www.mlb.com/giants/news/camilo-doval-giants-contract-christian-koss-traded-to-rays": "2026-11-21T03:20:33.422284+00:00",
     "https://www.mlb.com/giants/news/giants-henry-lalane-prospects-40-man-roster": "2026-11-18T03:46:43.013564+00:00",
@@ -405,37 +415,6 @@
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 94,
-      "finished_at": "2026-11-16T08:10:34.468921+00:00",
-      "game_selection_reasons": {
-        "already_posted": 2,
-        "game_source_duplicates": 0,
-        "not_game_story": 138,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 5,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 40,
-        "eligible": 2,
-        "quality_low": 17,
-        "selected": 0,
-        "stale": 79,
-        "story_already_posted": 2
-      },
-      "sources_failed": 4,
-      "sources_ok": 4,
-      "standalone_selected": 0,
-      "started_at": "2026-11-16T08:10:21.340180+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 94,
       "finished_at": "2026-11-16T16:18:21.673052+00:00",
@@ -2876,6 +2855,39 @@
       "sources_ok": 5,
       "standalone_selected": 2,
       "started_at": "2026-12-07T02:46:50.041888+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 65,
+      "finished_at": "2026-12-07T10:05:05.925051+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 129,
+        "quality_low": 1,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 30,
+        "deferred_for_breaking_news": 3,
+        "eligible": 2,
+        "missing_published": 6,
+        "quality_low": 8,
+        "selected": 1,
+        "stale": 80,
+        "story_already_posted": 1
+      },
+      "sources_failed": 3,
+      "sources_ok": 5,
+      "standalone_selected": 1,
+      "started_at": "2026-12-07T10:04:53.644704+00:00",
       "status": "completed"
     }
   ]
