@@ -2,24 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "Alex Pavlovic",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-16T01:19:44.872621+00:00",
-      "source": "NBC Sports Bay Area",
-      "title": "Giants trade former closer Ryan Walker to Brewers for two minor-league pitchers",
-      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/ryan-walker-trade-milwaukee-brewers/1980367/"
-    },
-    {
-      "author": "",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-16T01:19:45.795319+00:00",
-      "source": "The Athletic",
-      "title": "Giants' first offensive coordinator James Rowson embraces a football mentality",
-      "url": "https://www.nytimes.com/athletic/7780569/2026/11/14/giants-hire-james-rowson-offensive-coordinator/"
-    },
-    {
       "author": "Jay Jaffe",
       "game_key": "",
       "kind": "standalone",
@@ -360,6 +342,24 @@
       "source": "NBC Sports Bay Area",
       "title": "2025 MLB saves leader among Giants' 2027 non-roster invitees for spring training",
       "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/2027-spring-training-non-roster-invitees/1985600/"
+    },
+    {
+      "author": "John Shea",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-07T02:47:10.902049+00:00",
+      "source": "San Francisco Standard",
+      "title": "Bruce Bochy, Dusty Baker, and the truth Giants fans knew long before the Hall of Fame did",
+      "url": "https://sfstandard.com/2026/12/06/bruce-bochy-dusty-baker-hall-of-fame-giants/"
+    },
+    {
+      "author": "Alex Pavlovic",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-07T02:47:13.567299+00:00",
+      "source": "NBC Sports Bay Area",
+      "title": "Ex-Giants managers Bruce Bochy, Dusty Baker unanimously elected to Hall of Fame",
+      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/bruce-bochy-dusty-baker-hall-of-fame/1986272/"
     }
   ],
   "posted_urls": {
@@ -372,6 +372,7 @@
     "https://sfstandard.com/2026/11/30/kenley-jansen-sf-giants-2027-closer/": "2026-12-01T07:10:13.135366+00:00",
     "https://sfstandard.com/2026/12/01/mlb-lockout-strike-bill-gould-2027-forecast/": "2026-12-01T21:41:38.624970+00:00",
     "https://sfstandard.com/2026/12/02/kenley-jansen-sf-giants-lockout-owners/": "2026-12-02T14:02:36.712958+00:00",
+    "https://sfstandard.com/2026/12/06/bruce-bochy-dusty-baker-hall-of-fame-giants/": "2026-12-07T02:47:10.902049+00:00",
     "https://sfstandard.com/section-415/2026/11/17/sf-giants-buster-posey-podcast/": "2026-11-17T23:37:02.291140+00:00",
     "https://sfstandard.com/section-415/2026/12/03/section-415-podcast-learned-giants-mlb-lockout/": "2026-12-04T04:38:48.490884+00:00",
     "https://www.mlb.com/giants/news/brian-sabean-hall-of-fame-case": "2026-11-21T15:30:07.827081+00:00",
@@ -383,6 +384,7 @@
     "https://www.mlb.com/giants/news/kenley-jansen-introduced-by-giants": "2026-12-02T04:49:19.349953+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/2027-spring-training-non-roster-invitees/1985600/": "2026-12-04T23:27:13.158724+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/baseball-america-prospects-ranking/1981726/": "2026-11-21T03:20:38.698722+00:00",
+    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/bruce-bochy-dusty-baker-hall-of-fame/1986272/": "2026-12-07T02:47:13.567299+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-baseball-hall-fame-ballot/1980653/": "2026-11-17T00:23:53.058638+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-mlb-lockout-analysis/1985077/": "2026-12-03T02:48:08.567257+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/carson-seymour-trade-blue-jays/1984804/": "2026-12-02T04:49:16.979959+00:00",
@@ -392,10 +394,8 @@
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/logan-webb-open-trade-offers-report/1981898/": "2026-11-22T21:56:22.937100+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/rafael-devers-trade-report-padres/1984518/": "2026-12-01T07:10:09.892896+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/randy-rodriguez-update-buster-posey/1980937/": "2026-11-17T23:37:04.741433+00:00",
-    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/ryan-walker-trade-milwaukee-brewers/1980367/": "2026-11-16T01:19:44.872621+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/tony-vitello-james-rowson-new-hitting-philosophy/1982924/": "2026-11-25T00:59:24.362897+00:00",
     "https://www.nytimes.com/athletic/7748522/2026/11/30/kenley-jansen-sf-giants-free-agent-contract/": "2026-11-30T10:06:41.240891+00:00",
-    "https://www.nytimes.com/athletic/7780569/2026/11/14/giants-hire-james-rowson-offensive-coordinator/": "2026-11-16T01:19:45.795319+00:00",
     "https://www.nytimes.com/athletic/7788851/2026/11/17/pablo-sandoval-mlb-hall-of-fame-sf-giants/": "2026-11-17T16:59:27.216850+00:00",
     "https://www.nytimes.com/athletic/7801137/2026/11/21/sf-giants-logan-webb-trade-offers-mlb-offseason/": "2026-11-22T01:29:51.847206+00:00",
     "https://www.nytimes.com/athletic/7834446/2026/12/03/sf-giants-brendan-cellucci-bullpen-construction/": "2026-12-03T21:40:27.191116+00:00",
@@ -405,37 +405,6 @@
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 94,
-      "finished_at": "2026-11-16T01:19:46.597606+00:00",
-      "game_selection_reasons": {
-        "already_posted": 2,
-        "game_source_duplicates": 0,
-        "not_game_story": 138,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 5,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 38,
-        "eligible": 4,
-        "quality_low": 17,
-        "selected": 2,
-        "stale": 79,
-        "story_duplicate": 2
-      },
-      "sources_failed": 4,
-      "sources_ok": 4,
-      "standalone_selected": 2,
-      "started_at": "2026-11-16T01:19:17.901104+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 94,
       "finished_at": "2026-11-16T08:10:34.468921+00:00",
@@ -2874,6 +2843,39 @@
       "sources_ok": 5,
       "standalone_selected": 0,
       "started_at": "2026-12-06T22:52:11.424846+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 64,
+      "finished_at": "2026-12-07T02:47:14.369433+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 128,
+        "quality_low": 1,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 28,
+        "deferred_for_breaking_news": 3,
+        "eligible": 3,
+        "missing_published": 6,
+        "quality_low": 8,
+        "selected": 2,
+        "stale": 80,
+        "story_duplicate": 1
+      },
+      "sources_failed": 3,
+      "sources_ok": 5,
+      "standalone_selected": 2,
+      "started_at": "2026-12-07T02:46:50.041888+00:00",
       "status": "completed"
     }
   ]
