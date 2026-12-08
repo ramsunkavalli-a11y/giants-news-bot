@@ -2,24 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "Grant Brisbee",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-17T16:59:27.216850+00:00",
-      "source": "The Athletic",
-      "title": "Pablo Sandoval didn't have a Hall of Fame career, but he had Hall of Fame timing",
-      "url": "https://www.nytimes.com/athletic/7788851/2026/11/17/pablo-sandoval-mlb-hall-of-fame-sf-giants/"
-    },
-    {
-      "author": "John Shea",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-17T16:59:31.078227+00:00",
-      "source": "San Francisco Standard",
-      "title": "Giants manager Tony Vitello vows to ‘raise our standard.’ Here’s his plan",
-      "url": "https://sfstandard.com/2026/11/17/tony-vitello-sf-giants-manager-2027-changes/"
-    },
-    {
       "author": "Kerry Crowley",
       "game_key": "",
       "kind": "standalone",
@@ -360,11 +342,19 @@
       "source": "San Francisco Standard",
       "title": "Did Dusty Baker and Bruce Bochy leave the Giants too soon? We asked them",
       "url": "https://sfstandard.com/2026/12/08/baker-bochy-hall-of-fame-giants/"
+    },
+    {
+      "author": "",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-08T19:39:42.145806+00:00",
+      "source": "The Athletic",
+      "title": "Brian Sabean should be in the Hall of Fame, even if it’s obvious why he isn’t",
+      "url": "https://www.nytimes.com/athletic/7845886/2026/12/08/brian-sabean-mlb-hall-of-fame-case-sf-giants/"
     }
   ],
   "posted_urls": {
     "https://sfstandard.com/2026/11/17/sf-giants-rule-5-protection-henry-lalane/": "2026-11-18T03:46:40.472088+00:00",
-    "https://sfstandard.com/2026/11/17/tony-vitello-sf-giants-manager-2027-changes/": "2026-11-17T16:59:31.078227+00:00",
     "https://sfstandard.com/2026/11/19/dalton-wentz-sf-giants-prospect-fall-star/": "2026-11-19T16:41:59.060715+00:00",
     "https://sfstandard.com/2026/11/20/giants-rolling-dice-reliever-camilo-doval/": "2026-11-21T03:20:36.855649+00:00",
     "https://sfstandard.com/2026/11/24/logan-webb-sf-giants-trade-offers/": "2026-11-26T04:15:25.581786+00:00",
@@ -396,46 +386,15 @@
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/randy-rodriguez-update-buster-posey/1980937/": "2026-11-17T23:37:04.741433+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/tony-vitello-james-rowson-new-hitting-philosophy/1982924/": "2026-11-25T00:59:24.362897+00:00",
     "https://www.nytimes.com/athletic/7748522/2026/11/30/kenley-jansen-sf-giants-free-agent-contract/": "2026-11-30T10:06:41.240891+00:00",
-    "https://www.nytimes.com/athletic/7788851/2026/11/17/pablo-sandoval-mlb-hall-of-fame-sf-giants/": "2026-11-17T16:59:27.216850+00:00",
     "https://www.nytimes.com/athletic/7801137/2026/11/21/sf-giants-logan-webb-trade-offers-mlb-offseason/": "2026-11-22T01:29:51.847206+00:00",
     "https://www.nytimes.com/athletic/7834446/2026/12/03/sf-giants-brendan-cellucci-bullpen-construction/": "2026-12-03T21:40:27.191116+00:00",
     "https://www.nytimes.com/athletic/7835108/2026/12/03/sf-giants-carlos-estevez/": "2026-12-04T04:38:45.759541+00:00",
+    "https://www.nytimes.com/athletic/7845886/2026/12/08/brian-sabean-mlb-hall-of-fame-case-sf-giants/": "2026-12-08T19:39:42.145806+00:00",
     "https://www.nytimes.com/athletic/7846729/2026/12/08/san-francisco-giants-dusty-baker-bruce-bochy-hall-of-fame/": "2026-12-08T14:43:39.919118+00:00",
     "https://www.sfgate.com/giants/article/giants-casey-schmitt-trade-22537901.php": "2026-11-18T23:00:50.725965+00:00",
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 122,
-      "finished_at": "2026-11-17T16:59:31.881605+00:00",
-      "game_selection_reasons": {
-        "already_posted": 1,
-        "game_source_duplicates": 0,
-        "not_game_story": 139,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 4,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 44,
-        "eligible": 4,
-        "quality_low": 17,
-        "selected": 2,
-        "stale": 74,
-        "story_already_posted": 2
-      },
-      "sources_failed": 1,
-      "sources_ok": 7,
-      "standalone_selected": 2,
-      "started_at": "2026-11-17T16:58:47.567762+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 122,
       "finished_at": "2026-11-17T23:37:05.544461+00:00",
@@ -2883,6 +2842,38 @@
       "sources_ok": 6,
       "standalone_selected": 2,
       "started_at": "2026-12-08T14:43:27.913345+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 107,
+      "finished_at": "2026-12-08T19:39:42.949768+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 133,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 29,
+        "deferred_for_breaking_news": 4,
+        "eligible": 2,
+        "missing_published": 6,
+        "quality_low": 12,
+        "selected": 1,
+        "stale": 80,
+        "story_already_posted": 1
+      },
+      "sources_failed": 2,
+      "sources_ok": 6,
+      "standalone_selected": 1,
+      "started_at": "2026-12-08T19:39:26.452506+00:00",
       "status": "completed"
     }
   ]
