@@ -342,6 +342,24 @@
       "source": "NBC Sports Bay Area",
       "title": "Giants greats Bruce Bochy, Dusty Baker prepare for life as Hall of Famers",
       "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/bruce-bochy-dusty-baker-hall-of-fame-2/1986646/"
+    },
+    {
+      "author": "",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-08T14:43:39.919118+00:00",
+      "source": "The Athletic",
+      "title": "Giants legends and Hall of Famers Dusty Baker, Bruce Bochy: Finally together on the same team",
+      "url": "https://www.nytimes.com/athletic/7846729/2026/12/08/san-francisco-giants-dusty-baker-bruce-bochy-hall-of-fame/"
+    },
+    {
+      "author": "John Shea",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-08T14:43:42.821334+00:00",
+      "source": "San Francisco Standard",
+      "title": "Did Dusty Baker and Bruce Bochy leave the Giants too soon? We asked them",
+      "url": "https://sfstandard.com/2026/12/08/baker-bochy-hall-of-fame-giants/"
     }
   ],
   "posted_urls": {
@@ -354,6 +372,7 @@
     "https://sfstandard.com/2026/12/01/mlb-lockout-strike-bill-gould-2027-forecast/": "2026-12-01T21:41:38.624970+00:00",
     "https://sfstandard.com/2026/12/02/kenley-jansen-sf-giants-lockout-owners/": "2026-12-02T14:02:36.712958+00:00",
     "https://sfstandard.com/2026/12/06/bruce-bochy-dusty-baker-hall-of-fame-giants/": "2026-12-07T02:47:10.902049+00:00",
+    "https://sfstandard.com/2026/12/08/baker-bochy-hall-of-fame-giants/": "2026-12-08T14:43:42.821334+00:00",
     "https://sfstandard.com/section-415/2026/11/17/sf-giants-buster-posey-podcast/": "2026-11-17T23:37:02.291140+00:00",
     "https://sfstandard.com/section-415/2026/12/03/section-415-podcast-learned-giants-mlb-lockout/": "2026-12-04T04:38:48.490884+00:00",
     "https://www.mlb.com/giants/news/brian-sabean-hall-of-fame-case": "2026-11-21T15:30:07.827081+00:00",
@@ -381,41 +400,11 @@
     "https://www.nytimes.com/athletic/7801137/2026/11/21/sf-giants-logan-webb-trade-offers-mlb-offseason/": "2026-11-22T01:29:51.847206+00:00",
     "https://www.nytimes.com/athletic/7834446/2026/12/03/sf-giants-brendan-cellucci-bullpen-construction/": "2026-12-03T21:40:27.191116+00:00",
     "https://www.nytimes.com/athletic/7835108/2026/12/03/sf-giants-carlos-estevez/": "2026-12-04T04:38:45.759541+00:00",
+    "https://www.nytimes.com/athletic/7846729/2026/12/08/san-francisco-giants-dusty-baker-bruce-bochy-hall-of-fame/": "2026-12-08T14:43:39.919118+00:00",
     "https://www.sfgate.com/giants/article/giants-casey-schmitt-trade-22537901.php": "2026-11-18T23:00:50.725965+00:00",
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 112,
-      "finished_at": "2026-11-17T12:11:06.408886+00:00",
-      "game_selection_reasons": {
-        "already_posted": 1,
-        "game_source_duplicates": 0,
-        "not_game_story": 139,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 4,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 44,
-        "eligible": 2,
-        "quality_low": 17,
-        "selected": 0,
-        "stale": 76,
-        "story_already_posted": 2
-      },
-      "sources_failed": 2,
-      "sources_ok": 6,
-      "standalone_selected": 0,
-      "started_at": "2026-11-17T12:10:39.770439+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 122,
       "finished_at": "2026-11-17T16:59:31.881605+00:00",
@@ -2861,6 +2850,39 @@
       "sources_ok": 5,
       "standalone_selected": 0,
       "started_at": "2026-12-08T07:48:07.937801+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 107,
+      "finished_at": "2026-12-08T14:43:43.624237+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 133,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 28,
+        "deferred_for_breaking_news": 4,
+        "eligible": 4,
+        "missing_published": 6,
+        "quality_low": 12,
+        "selected": 2,
+        "source_cap_cluster": 1,
+        "stale": 79,
+        "story_already_posted": 1
+      },
+      "sources_failed": 2,
+      "sources_ok": 6,
+      "standalone_selected": 2,
+      "started_at": "2026-12-08T14:43:27.913345+00:00",
       "status": "completed"
     }
   ]
