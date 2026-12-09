@@ -2,33 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "Alex Pavlovic",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-18T03:46:37.493509+00:00",
-      "source": "NBC Sports Bay Area",
-      "title": "Giants designate Christian Koss for assignment, add prospects to 40-man roster",
-      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/christian-koss-henry-lalane-rule-5-draft/1981034/"
-    },
-    {
-      "author": "John Shea",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-18T03:46:40.472088+00:00",
-      "source": "San Francisco Standard",
-      "title": "Giants roster changes: Why Buster Posey added 3 pitchers ahead of a key MLB deadline",
-      "url": "https://sfstandard.com/2026/11/17/sf-giants-rule-5-protection-henry-lalane/"
-    },
-    {
-      "author": "Maria Guardado",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-18T03:46:43.013564+00:00",
-      "source": "MLB.com",
-      "title": "Lalane headlines group of prospects added to Giants' 40-man roster",
-      "url": "https://www.mlb.com/giants/news/giants-henry-lalane-prospects-40-man-roster"
-    },
-    {
       "author": "Maria Guardado",
       "game_key": "",
       "kind": "standalone",
@@ -336,7 +309,6 @@
     }
   ],
   "posted_urls": {
-    "https://sfstandard.com/2026/11/17/sf-giants-rule-5-protection-henry-lalane/": "2026-11-18T03:46:40.472088+00:00",
     "https://sfstandard.com/2026/11/19/dalton-wentz-sf-giants-prospect-fall-star/": "2026-11-19T16:41:59.060715+00:00",
     "https://sfstandard.com/2026/11/20/giants-rolling-dice-reliever-camilo-doval/": "2026-11-21T03:20:36.855649+00:00",
     "https://sfstandard.com/2026/11/24/logan-webb-sf-giants-trade-offers/": "2026-11-26T04:15:25.581786+00:00",
@@ -349,7 +321,6 @@
     "https://www.mlb.com/giants/news/brian-sabean-hall-of-fame-case": "2026-11-21T15:30:07.827081+00:00",
     "https://www.mlb.com/giants/news/bruce-bochy-elected-to-national-baseball-hall-of-fame": "2026-12-07T10:05:05.121287+00:00",
     "https://www.mlb.com/giants/news/camilo-doval-giants-contract-christian-koss-traded-to-rays": "2026-11-21T03:20:33.422284+00:00",
-    "https://www.mlb.com/giants/news/giants-henry-lalane-prospects-40-man-roster": "2026-11-18T03:46:43.013564+00:00",
     "https://www.mlb.com/giants/news/giants-prospects-visit-boys-and-girls-club-san-francisco": "2026-11-25T13:16:22.419299+00:00",
     "https://www.mlb.com/giants/news/henry-lalane-settling-in-with-giants": "2026-11-18T16:38:36.662607+00:00",
     "https://www.mlb.com/giants/news/kenley-jansen-introduced-by-giants": "2026-12-02T04:49:19.349953+00:00",
@@ -359,7 +330,6 @@
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/bruce-bochy-dusty-baker-hall-of-fame/1986272/": "2026-12-07T02:47:13.567299+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-mlb-lockout-analysis/1985077/": "2026-12-03T02:48:08.567257+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/carson-seymour-trade-blue-jays/1984804/": "2026-12-02T04:49:16.979959+00:00",
-    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/christian-koss-henry-lalane-rule-5-draft/1981034/": "2026-11-18T03:46:37.493509+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-free-agency-bullpen-analysis/1984304/": "2026-11-30T10:06:43.384569+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-join-rival-free-agency/1984747/": "2026-12-02T14:02:38.922749+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/logan-webb-open-trade-offers-report/1981898/": "2026-11-22T21:56:22.937100+00:00",
@@ -375,38 +345,6 @@
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 121,
-      "finished_at": "2026-11-18T03:46:43.816450+00:00",
-      "game_selection_reasons": {
-        "already_posted": 1,
-        "game_source_duplicates": 0,
-        "not_game_story": 138,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 4,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 47,
-        "eligible": 6,
-        "quality_low": 16,
-        "selected": 3,
-        "stale": 69,
-        "story_already_posted": 2,
-        "story_duplicate": 1
-      },
-      "sources_failed": 1,
-      "sources_ok": 7,
-      "standalone_selected": 3,
-      "started_at": "2026-11-18T03:46:18.972784+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 121,
       "finished_at": "2026-11-18T11:59:49.001341+00:00",
@@ -2855,6 +2793,38 @@
       "sources_ok": 6,
       "standalone_selected": 0,
       "started_at": "2026-12-09T02:01:18.034446+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 108,
+      "finished_at": "2026-12-09T06:55:46.882730+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 134,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 28,
+        "deferred_for_breaking_news": 4,
+        "eligible": 1,
+        "missing_published": 8,
+        "quality_low": 13,
+        "selected": 0,
+        "stale": 80,
+        "story_already_posted": 1
+      },
+      "sources_failed": 2,
+      "sources_ok": 6,
+      "standalone_selected": 0,
+      "started_at": "2026-12-09T06:55:34.827543+00:00",
       "status": "completed"
     }
   ]
