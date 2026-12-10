@@ -2,15 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "Alex Simon",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-18T23:00:50.725965+00:00",
-      "source": "SFGATE",
-      "title": "The SF Giants have reportedly put Casey Schmitt on the trade block",
-      "url": "https://www.sfgate.com/giants/article/giants-casey-schmitt-trade-22537901.php"
-    },
-    {
       "author": "John Shea",
       "game_key": "",
       "kind": "standalone",
@@ -331,72 +322,9 @@
     "https://www.nytimes.com/athletic/7835108/2026/12/03/sf-giants-carlos-estevez/": "2026-12-04T04:38:45.759541+00:00",
     "https://www.nytimes.com/athletic/7845886/2026/12/08/brian-sabean-mlb-hall-of-fame-case-sf-giants/": "2026-12-08T19:39:42.145806+00:00",
     "https://www.nytimes.com/athletic/7846729/2026/12/08/san-francisco-giants-dusty-baker-bruce-bochy-hall-of-fame/": "2026-12-08T14:43:39.919118+00:00",
-    "https://www.sfgate.com/giants/article/giants-casey-schmitt-trade-22537901.php": "2026-11-18T23:00:50.725965+00:00",
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 122,
-      "finished_at": "2026-11-18T23:00:51.529738+00:00",
-      "game_selection_reasons": {
-        "already_posted": 1,
-        "game_source_duplicates": 0,
-        "not_game_story": 139,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 4,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 50,
-        "eligible": 5,
-        "quality_low": 16,
-        "selected": 1,
-        "stale": 68,
-        "story_already_posted": 4
-      },
-      "sources_failed": 1,
-      "sources_ok": 7,
-      "standalone_selected": 1,
-      "started_at": "2026-11-18T23:00:31.207644+00:00",
-      "status": "completed"
-    },
-    {
-      "discovered": 122,
-      "finished_at": "2026-11-19T03:44:44.620016+00:00",
-      "game_selection_reasons": {
-        "already_posted": 1,
-        "game_source_duplicates": 0,
-        "not_game_story": 139,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 4,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 50,
-        "eligible": 2,
-        "quality_low": 17,
-        "selected": 0,
-        "stale": 70,
-        "story_already_posted": 2
-      },
-      "sources_failed": 1,
-      "sources_ok": 7,
-      "standalone_selected": 0,
-      "started_at": "2026-11-19T03:44:30.655002+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 122,
       "finished_at": "2026-11-19T11:56:57.773434+00:00",
@@ -2817,6 +2745,36 @@
       "sources_ok": 6,
       "standalone_selected": 0,
       "started_at": "2026-12-09T22:39:17.342700+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 95,
+      "finished_at": "2026-12-10T06:21:45.856823+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 135,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 27,
+        "deferred_for_breaking_news": 4,
+        "missing_published": 8,
+        "quality_low": 15,
+        "selected": 0,
+        "stale": 81
+      },
+      "sources_failed": 3,
+      "sources_ok": 5,
+      "standalone_selected": 0,
+      "started_at": "2026-12-10T06:21:29.190293+00:00",
       "status": "completed"
     }
   ]
