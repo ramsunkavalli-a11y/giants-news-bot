@@ -2,15 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "John Shea",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-19T16:41:59.060715+00:00",
-      "source": "San Francisco Standard",
-      "title": "Why the Giants’ 16th round draft pick could become one of their top prospects",
-      "url": "https://sfstandard.com/2026/11/19/dalton-wentz-sf-giants-prospect-fall-star/"
-    },
-    {
       "author": "Maria Guardado",
       "game_key": "",
       "kind": "standalone",
@@ -288,10 +279,18 @@
       "source": "The Athletic",
       "title": "Brian Sabean should be in the Hall of Fame, even if it’s obvious why he isn’t",
       "url": "https://www.nytimes.com/athletic/7845886/2026/12/08/brian-sabean-mlb-hall-of-fame-case-sf-giants/"
+    },
+    {
+      "author": "Tim Kawakami",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-10T18:39:51.056219+00:00",
+      "source": "San Francisco Standard",
+      "title": "Kawakami: Easy way to pick a side in MLB’s labor war — the one without John Fisher",
+      "url": "https://sfstandard.com/2026/12/10/john-fisher-mlb-lockout-las-vegas/"
     }
   ],
   "posted_urls": {
-    "https://sfstandard.com/2026/11/19/dalton-wentz-sf-giants-prospect-fall-star/": "2026-11-19T16:41:59.060715+00:00",
     "https://sfstandard.com/2026/11/20/giants-rolling-dice-reliever-camilo-doval/": "2026-11-21T03:20:36.855649+00:00",
     "https://sfstandard.com/2026/11/24/logan-webb-sf-giants-trade-offers/": "2026-11-26T04:15:25.581786+00:00",
     "https://sfstandard.com/2026/11/30/kenley-jansen-sf-giants-2027-closer/": "2026-12-01T07:10:13.135366+00:00",
@@ -299,6 +298,7 @@
     "https://sfstandard.com/2026/12/02/kenley-jansen-sf-giants-lockout-owners/": "2026-12-02T14:02:36.712958+00:00",
     "https://sfstandard.com/2026/12/06/bruce-bochy-dusty-baker-hall-of-fame-giants/": "2026-12-07T02:47:10.902049+00:00",
     "https://sfstandard.com/2026/12/08/baker-bochy-hall-of-fame-giants/": "2026-12-08T14:43:42.821334+00:00",
+    "https://sfstandard.com/2026/12/10/john-fisher-mlb-lockout-las-vegas/": "2026-12-10T18:39:51.056219+00:00",
     "https://sfstandard.com/section-415/2026/12/03/section-415-podcast-learned-giants-mlb-lockout/": "2026-12-04T04:38:48.490884+00:00",
     "https://www.mlb.com/giants/news/brian-sabean-hall-of-fame-case": "2026-11-21T15:30:07.827081+00:00",
     "https://www.mlb.com/giants/news/bruce-bochy-elected-to-national-baseball-hall-of-fame": "2026-12-07T10:05:05.121287+00:00",
@@ -325,68 +325,6 @@
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 122,
-      "finished_at": "2026-11-19T11:56:57.773434+00:00",
-      "game_selection_reasons": {
-        "already_posted": 1,
-        "game_source_duplicates": 0,
-        "not_game_story": 139,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 4,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 49,
-        "eligible": 2,
-        "quality_low": 17,
-        "selected": 0,
-        "stale": 71,
-        "story_already_posted": 2
-      },
-      "sources_failed": 1,
-      "sources_ok": 7,
-      "standalone_selected": 0,
-      "started_at": "2026-11-19T11:56:32.955857+00:00",
-      "status": "completed"
-    },
-    {
-      "discovered": 122,
-      "finished_at": "2026-11-19T16:41:59.863657+00:00",
-      "game_selection_reasons": {
-        "already_posted": 1,
-        "game_source_duplicates": 0,
-        "not_game_story": 139,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 4,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 48,
-        "eligible": 3,
-        "quality_low": 16,
-        "selected": 1,
-        "stale": 72,
-        "story_already_posted": 2
-      },
-      "sources_failed": 1,
-      "sources_ok": 7,
-      "standalone_selected": 1,
-      "started_at": "2026-11-19T16:41:38.133775+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 118,
       "finished_at": "2026-11-19T23:10:02.294029+00:00",
@@ -2805,6 +2743,37 @@
       "sources_ok": 5,
       "standalone_selected": 0,
       "started_at": "2026-12-10T10:36:05.105821+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 96,
+      "finished_at": "2026-12-10T18:39:51.859395+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 136,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 26,
+        "deferred_for_breaking_news": 5,
+        "eligible": 1,
+        "missing_published": 8,
+        "quality_low": 14,
+        "selected": 1,
+        "stale": 82
+      },
+      "sources_failed": 3,
+      "sources_ok": 5,
+      "standalone_selected": 1,
+      "started_at": "2026-12-10T18:39:35.567181+00:00",
       "status": "completed"
     }
   ]
