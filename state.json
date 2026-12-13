@@ -2717,6 +2717,36 @@
       "standalone_selected": 0,
       "started_at": "2026-12-13T09:14:16.769081+00:00",
       "status": "completed"
+    },
+    {
+      "discovered": 19,
+      "finished_at": "2026-12-13T14:39:54.285753+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 136,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 24,
+        "deferred_for_breaking_news": 5,
+        "missing_published": 9,
+        "quality_low": 14,
+        "selected": 0,
+        "stale": 84
+      },
+      "sources_failed": 6,
+      "sources_ok": 2,
+      "standalone_selected": 0,
+      "started_at": "2026-12-13T14:39:43.005560+00:00",
+      "status": "completed"
     }
   ]
 }
