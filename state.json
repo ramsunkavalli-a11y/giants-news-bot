@@ -2,15 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-22T01:29:51.847206+00:00",
-      "source": "The Athletic",
-      "title": "Why the Giants are listening to trade offers for ace Logan Webb",
-      "url": "https://www.nytimes.com/athletic/7801137/2026/11/21/sf-giants-logan-webb-trade-offers-mlb-offseason/"
-    },
-    {
       "author": "Will Simonds",
       "game_key": "",
       "kind": "standalone",
@@ -277,7 +268,6 @@
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/rafael-devers-trade-report-padres/1984518/": "2026-12-01T07:10:09.892896+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/tony-vitello-james-rowson-new-hitting-philosophy/1982924/": "2026-11-25T00:59:24.362897+00:00",
     "https://www.nytimes.com/athletic/7748522/2026/11/30/kenley-jansen-sf-giants-free-agent-contract/": "2026-11-30T10:06:41.240891+00:00",
-    "https://www.nytimes.com/athletic/7801137/2026/11/21/sf-giants-logan-webb-trade-offers-mlb-offseason/": "2026-11-22T01:29:51.847206+00:00",
     "https://www.nytimes.com/athletic/7834446/2026/12/03/sf-giants-brendan-cellucci-bullpen-construction/": "2026-12-03T21:40:27.191116+00:00",
     "https://www.nytimes.com/athletic/7835108/2026/12/03/sf-giants-carlos-estevez/": "2026-12-04T04:38:45.759541+00:00",
     "https://www.nytimes.com/athletic/7845886/2026/12/08/brian-sabean-mlb-hall-of-fame-case-sf-giants/": "2026-12-08T19:39:42.145806+00:00",
@@ -285,36 +275,6 @@
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 106,
-      "finished_at": "2026-11-22T01:29:52.650153+00:00",
-      "game_selection_reasons": {
-        "game_source_duplicates": 0,
-        "not_game_story": 145,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 3,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 49,
-        "eligible": 6,
-        "quality_low": 15,
-        "selected": 1,
-        "stale": 75,
-        "story_already_posted": 5
-      },
-      "sources_failed": 3,
-      "sources_ok": 5,
-      "standalone_selected": 1,
-      "started_at": "2026-11-22T01:29:30.676025+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 106,
       "finished_at": "2026-11-22T08:20:54.081534+00:00",
@@ -2726,6 +2686,36 @@
       "sources_ok": 3,
       "standalone_selected": 0,
       "started_at": "2026-12-12T23:15:52.813520+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 29,
+      "finished_at": "2026-12-13T06:33:25.272210+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 136,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 24,
+        "deferred_for_breaking_news": 5,
+        "missing_published": 9,
+        "quality_low": 14,
+        "selected": 0,
+        "stale": 84
+      },
+      "sources_failed": 5,
+      "sources_ok": 3,
+      "standalone_selected": 0,
+      "started_at": "2026-12-13T06:33:11.431504+00:00",
       "status": "completed"
     }
   ]
