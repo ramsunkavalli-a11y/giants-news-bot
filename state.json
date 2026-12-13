@@ -2,15 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "Will Simonds",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-11-22T21:56:22.937100+00:00",
-      "source": "NBC Sports Bay Area",
-      "title": "Giants open to Webb trade?",
-      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/logan-webb-open-trade-offers-report/1981898/"
-    },
-    {
       "author": "Dylan Grausz",
       "game_key": "",
       "kind": "standalone",
@@ -264,7 +255,6 @@
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/carson-seymour-trade-blue-jays/1984804/": "2026-12-02T04:49:16.979959+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-free-agency-bullpen-analysis/1984304/": "2026-11-30T10:06:43.384569+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-join-rival-free-agency/1984747/": "2026-12-02T14:02:38.922749+00:00",
-    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/logan-webb-open-trade-offers-report/1981898/": "2026-11-22T21:56:22.937100+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/rafael-devers-trade-report-padres/1984518/": "2026-12-01T07:10:09.892896+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/tony-vitello-james-rowson-new-hitting-philosophy/1982924/": "2026-11-25T00:59:24.362897+00:00",
     "https://www.nytimes.com/athletic/7748522/2026/11/30/kenley-jansen-sf-giants-free-agent-contract/": "2026-11-30T10:06:41.240891+00:00",
@@ -275,66 +265,6 @@
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 106,
-      "finished_at": "2026-11-22T14:48:59.255035+00:00",
-      "game_selection_reasons": {
-        "game_source_duplicates": 0,
-        "not_game_story": 144,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 3,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 49,
-        "eligible": 5,
-        "quality_low": 15,
-        "selected": 0,
-        "stale": 75,
-        "story_already_posted": 5
-      },
-      "sources_failed": 3,
-      "sources_ok": 5,
-      "standalone_selected": 0,
-      "started_at": "2026-11-22T14:48:38.750354+00:00",
-      "status": "completed"
-    },
-    {
-      "discovered": 106,
-      "finished_at": "2026-11-22T21:56:23.740821+00:00",
-      "game_selection_reasons": {
-        "game_source_duplicates": 0,
-        "not_game_story": 144,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 3,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 49,
-        "eligible": 4,
-        "quality_low": 15,
-        "selected": 1,
-        "stale": 76,
-        "story_already_posted": 3
-      },
-      "sources_failed": 3,
-      "sources_ok": 5,
-      "standalone_selected": 1,
-      "started_at": "2026-11-22T21:56:09.695458+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 106,
       "finished_at": "2026-11-23T01:54:40.523566+00:00",
@@ -2746,6 +2676,36 @@
       "sources_ok": 2,
       "standalone_selected": 0,
       "started_at": "2026-12-13T14:39:43.005560+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 0,
+      "finished_at": "2026-12-13T22:06:17.895613+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 136,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 23,
+        "deferred_for_breaking_news": 5,
+        "missing_published": 10,
+        "quality_low": 14,
+        "selected": 0,
+        "stale": 84
+      },
+      "sources_failed": 7,
+      "sources_ok": 1,
+      "standalone_selected": 0,
+      "started_at": "2026-12-13T22:05:58.398300+00:00",
       "status": "completed"
     }
   ]
