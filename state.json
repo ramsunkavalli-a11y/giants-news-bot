@@ -243,6 +243,15 @@
       "source": "FanGraphs",
       "title": "2027 ZiPS Projections: San Francisco Giants",
       "url": "https://blogs.fangraphs.com/2027-zips-projections-san-francisco-giants/"
+    },
+    {
+      "author": "Astrid Kane",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-17T14:31:04.575754+00:00",
+      "source": "San Francisco Standard",
+      "title": "‘No way we survive’: A baseball lockout could upend one of SF’s buzziest food scenes",
+      "url": "https://sfstandard.com/2026/12/17/mlb-lockout-oracle-park-restaurants/"
     }
   ],
   "posted_urls": {
@@ -254,6 +263,7 @@
     "https://sfstandard.com/2026/12/08/baker-bochy-hall-of-fame-giants/": "2026-12-08T14:43:42.821334+00:00",
     "https://sfstandard.com/2026/12/10/john-fisher-mlb-lockout-las-vegas/": "2026-12-10T18:39:51.056219+00:00",
     "https://sfstandard.com/2026/12/15/sf-giants-2027-mlb-lockout-canceled-season/": "2026-12-15T16:08:38.351016+00:00",
+    "https://sfstandard.com/2026/12/17/mlb-lockout-oracle-park-restaurants/": "2026-12-17T14:31:04.575754+00:00",
     "https://sfstandard.com/section-415/2026/12/03/section-415-podcast-learned-giants-mlb-lockout/": "2026-12-04T04:38:48.490884+00:00",
     "https://www.mlb.com/giants/news/bruce-bochy-elected-to-national-baseball-hall-of-fame": "2026-12-07T10:05:05.121287+00:00",
     "https://www.mlb.com/giants/news/kenley-jansen-introduced-by-giants": "2026-12-02T04:49:19.349953+00:00",
@@ -275,36 +285,6 @@
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 121,
-      "finished_at": "2026-11-26T12:56:59.075694+00:00",
-      "game_selection_reasons": {
-        "game_source_duplicates": 0,
-        "not_game_story": 145,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 2,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 48,
-        "eligible": 2,
-        "quality_low": 16,
-        "selected": 0,
-        "stale": 79,
-        "story_already_posted": 2
-      },
-      "sources_failed": 2,
-      "sources_ok": 6,
-      "standalone_selected": 0,
-      "started_at": "2026-11-26T12:56:40.901543+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 121,
       "finished_at": "2026-11-26T17:50:27.176056+00:00",
@@ -2777,6 +2757,37 @@
       "sources_ok": 6,
       "standalone_selected": 0,
       "started_at": "2026-12-17T10:14:08.686005+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 66,
+      "finished_at": "2026-12-17T14:31:05.378877+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 141,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 25,
+        "deferred_for_breaking_news": 6,
+        "eligible": 1,
+        "missing_published": 12,
+        "quality_low": 16,
+        "selected": 1,
+        "stale": 81
+      },
+      "sources_failed": 3,
+      "sources_ok": 5,
+      "standalone_selected": 1,
+      "started_at": "2026-12-17T14:30:46.204211+00:00",
       "status": "completed"
     }
   ]
