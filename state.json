@@ -306,34 +306,6 @@
   },
   "run_history": [
     {
-      "discovered": 78,
-      "finished_at": "2026-11-27T04:23:48.009756+00:00",
-      "game_selection_reasons": {
-        "game_source_duplicates": 0,
-        "not_game_story": 145,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 2,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 48,
-        "quality_low": 16,
-        "selected": 0,
-        "stale": 81
-      },
-      "sources_failed": 3,
-      "sources_ok": 5,
-      "standalone_selected": 0,
-      "started_at": "2026-11-27T04:23:27.151262+00:00",
-      "status": "completed"
-    },
-    {
       "discovered": 64,
       "finished_at": "2026-11-27T12:52:42.976917+00:00",
       "game_selection_reasons": {
@@ -2811,6 +2783,36 @@
       "sources_ok": 5,
       "standalone_selected": 0,
       "started_at": "2026-12-18T01:37:46.519137+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 75,
+      "finished_at": "2026-12-18T09:54:28.081894+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 142,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 28,
+        "deferred_for_breaking_news": 6,
+        "missing_published": 12,
+        "quality_low": 16,
+        "selected": 0,
+        "stale": 80
+      },
+      "sources_failed": 3,
+      "sources_ok": 5,
+      "standalone_selected": 0,
+      "started_at": "2026-12-18T09:54:16.257558+00:00",
       "status": "completed"
     }
   ]
