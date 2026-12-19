@@ -327,34 +327,6 @@
   "run_history": [
     {
       "discovered": 25,
-      "finished_at": "2026-11-28T12:03:47.554770+00:00",
-      "game_selection_reasons": {
-        "game_source_duplicates": 0,
-        "not_game_story": 144,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 2,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 46,
-        "quality_low": 16,
-        "selected": 0,
-        "stale": 82
-      },
-      "sources_failed": 6,
-      "sources_ok": 2,
-      "standalone_selected": 0,
-      "started_at": "2026-11-28T12:03:30.670394+00:00",
-      "status": "completed"
-    },
-    {
-      "discovered": 25,
       "finished_at": "2026-11-28T16:18:48.064597+00:00",
       "game_selection_reasons": {
         "game_source_duplicates": 0,
@@ -2842,6 +2814,36 @@
       "sources_ok": 6,
       "standalone_selected": 0,
       "started_at": "2026-12-19T09:29:16.179959+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 91,
+      "finished_at": "2026-12-19T13:28:11.697876+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 143,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 30,
+        "deferred_for_breaking_news": 6,
+        "missing_published": 12,
+        "quality_low": 16,
+        "selected": 0,
+        "stale": 79
+      },
+      "sources_failed": 2,
+      "sources_ok": 6,
+      "standalone_selected": 0,
+      "started_at": "2026-12-19T13:28:02.642555+00:00",
       "status": "completed"
     }
   ]
