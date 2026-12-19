@@ -270,6 +270,24 @@
       "source": "MLB.com",
       "title": "Giants' 5 best homegrown Draft picks",
       "url": "https://www.mlb.com/giants/news/giants-best-homegrown-draft-picks"
+    },
+    {
+      "author": "Alex Simon",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-19T01:29:20.406021+00:00",
+      "source": "SFGATE",
+      "title": "Day before MLB banned Pride Night hats, SF Giants held holiday party at drag show",
+      "url": "https://www.sfgate.com/giants/article/giants-holiday-party-drag-show-22588316.php"
+    },
+    {
+      "author": "",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-19T01:29:21.474730+00:00",
+      "source": "The Athletic",
+      "title": "MLB tightens ban on uniform changes in response to Giants' Pride Night controversy",
+      "url": "https://www.nytimes.com/athletic/7873957/2026/12/18/mlb-uniform-changes-ban-sf-giants-pride-night/"
     }
   ],
   "posted_urls": {
@@ -302,37 +320,11 @@
     "https://www.nytimes.com/athletic/7846729/2026/12/08/san-francisco-giants-dusty-baker-bruce-bochy-hall-of-fame/": "2026-12-08T14:43:39.919118+00:00",
     "https://www.nytimes.com/athletic/7856296/2026/12/14/sf-giants-roster-projection-lockout/": "2026-12-14T15:58:23.596143+00:00",
     "https://www.nytimes.com/athletic/7870840/2026/12/17/sf-giants-jung-hoo-lee-trade-possibilities/": "2026-12-17T20:42:04.381564+00:00",
+    "https://www.nytimes.com/athletic/7873957/2026/12/18/mlb-uniform-changes-ban-sf-giants-pride-night/": "2026-12-19T01:29:21.474730+00:00",
+    "https://www.sfgate.com/giants/article/giants-holiday-party-drag-show-22588316.php": "2026-12-19T01:29:20.406021+00:00",
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 25,
-      "finished_at": "2026-11-28T00:10:39.281172+00:00",
-      "game_selection_reasons": {
-        "game_source_duplicates": 0,
-        "not_game_story": 144,
-        "quality_low": 2,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 2,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 47,
-        "quality_low": 16,
-        "selected": 0,
-        "stale": 81
-      },
-      "sources_failed": 6,
-      "sources_ok": 2,
-      "standalone_selected": 0,
-      "started_at": "2026-11-28T00:10:25.025906+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 25,
       "finished_at": "2026-11-28T04:04:12.817947+00:00",
@@ -2817,6 +2809,37 @@
       "sources_ok": 5,
       "standalone_selected": 0,
       "started_at": "2026-12-18T20:43:25.159406+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 91,
+      "finished_at": "2026-12-19T01:29:22.277016+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 143,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 28,
+        "deferred_for_breaking_news": 6,
+        "eligible": 2,
+        "missing_published": 12,
+        "quality_low": 16,
+        "selected": 2,
+        "stale": 79
+      },
+      "sources_failed": 2,
+      "sources_ok": 6,
+      "standalone_selected": 2,
+      "started_at": "2026-12-19T01:29:06.232923+00:00",
       "status": "completed"
     }
   ]
