@@ -279,6 +279,15 @@
       "source": "NBC Sports Bay Area",
       "title": "Giants issue statement as MLB bans Pride Night hats after ‘needless' controversy",
       "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/pride-night-uniform-hat-ban/1989818/"
+    },
+    {
+      "author": "Maria Guardado",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-21T23:13:03.568707+00:00",
+      "source": "MLB.com",
+      "title": "Giants’ Top 5 at second base: Guardado's take",
+      "url": "https://www.mlb.com/giants/news/giants-all-time-top-second-basemen"
     }
   ],
   "posted_urls": {
@@ -293,6 +302,7 @@
     "https://sfstandard.com/2026/12/17/mlb-lockout-oracle-park-restaurants/": "2026-12-17T14:31:04.575754+00:00",
     "https://sfstandard.com/section-415/2026/12/03/section-415-podcast-learned-giants-mlb-lockout/": "2026-12-04T04:38:48.490884+00:00",
     "https://www.mlb.com/giants/news/bruce-bochy-elected-to-national-baseball-hall-of-fame": "2026-12-07T10:05:05.121287+00:00",
+    "https://www.mlb.com/giants/news/giants-all-time-top-second-basemen": "2026-12-21T23:13:03.568707+00:00",
     "https://www.mlb.com/giants/news/giants-best-homegrown-draft-picks": "2026-12-17T20:42:06.616068+00:00",
     "https://www.mlb.com/giants/news/kenley-jansen-introduced-by-giants": "2026-12-02T04:49:19.349953+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/2027-spring-training-non-roster-invitees/1985600/": "2026-12-04T23:27:13.158724+00:00",
@@ -315,36 +325,6 @@
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 96,
-      "finished_at": "2026-11-30T19:39:10.818529+00:00",
-      "game_selection_reasons": {
-        "game_source_duplicates": 0,
-        "not_game_story": 146,
-        "quality_low": 1,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 2,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 44,
-        "eligible": 2,
-        "quality_low": 18,
-        "selected": 0,
-        "stale": 82,
-        "story_already_posted": 2
-      },
-      "sources_failed": 4,
-      "sources_ok": 4,
-      "standalone_selected": 0,
-      "started_at": "2026-11-30T19:38:55.489880+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 107,
       "finished_at": "2026-12-01T07:10:14.013513+00:00",
@@ -2848,6 +2828,37 @@
       "sources_ok": 5,
       "standalone_selected": 0,
       "started_at": "2026-12-21T15:58:49.199509+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 110,
+      "finished_at": "2026-12-21T23:13:04.371034+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 145,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 29,
+        "deferred_for_breaking_news": 5,
+        "eligible": 1,
+        "missing_published": 13,
+        "quality_low": 19,
+        "selected": 1,
+        "stale": 78
+      },
+      "sources_failed": 3,
+      "sources_ok": 5,
+      "standalone_selected": 1,
+      "started_at": "2026-12-21T23:11:30.022016+00:00",
       "status": "completed"
     }
   ]
