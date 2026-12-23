@@ -2,24 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "John Shea",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-12-02T14:02:36.712958+00:00",
-      "source": "San Francisco Standard",
-      "title": "The Giants signed Kenley Jansen for $9 million. Two hours later, he went after MLB owners",
-      "url": "https://sfstandard.com/2026/12/02/kenley-jansen-sf-giants-lockout-owners/"
-    },
-    {
-      "author": "Alex Pavlovic",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-12-02T14:02:38.922749+00:00",
-      "source": "NBC Sports Bay Area",
-      "title": "Why former Dodgers star closer Kenley Jansen is excited to join rival Giants",
-      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-join-rival-free-agency/1984747/"
-    },
-    {
       "author": "Alex Simon",
       "game_key": "",
       "kind": "standalone",
@@ -247,7 +229,6 @@
   ],
   "posted_urls": {
     "https://blogs.fangraphs.com/2027-zips-projections-san-francisco-giants/": "2026-12-16T18:11:59.535182+00:00",
-    "https://sfstandard.com/2026/12/02/kenley-jansen-sf-giants-lockout-owners/": "2026-12-02T14:02:36.712958+00:00",
     "https://sfstandard.com/2026/12/06/bruce-bochy-dusty-baker-hall-of-fame-giants/": "2026-12-07T02:47:10.902049+00:00",
     "https://sfstandard.com/2026/12/08/baker-bochy-hall-of-fame-giants/": "2026-12-08T14:43:42.821334+00:00",
     "https://sfstandard.com/2026/12/10/john-fisher-mlb-lockout-las-vegas/": "2026-12-10T18:39:51.056219+00:00",
@@ -261,7 +242,6 @@
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/bruce-bochy-dusty-baker-hall-of-fame-2/1986646/": "2026-12-08T05:18:33.686119+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/bruce-bochy-dusty-baker-hall-of-fame/1986272/": "2026-12-07T02:47:13.567299+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-mlb-lockout-analysis/1985077/": "2026-12-03T02:48:08.567257+00:00",
-    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/kenley-jansen-join-rival-free-agency/1984747/": "2026-12-02T14:02:38.922749+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/new-york-yankees-minor-league-trade/1988530/": "2026-12-15T02:29:23.598739+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/pride-night-uniform-hat-ban/1989818/": "2026-12-19T19:55:47.294112+00:00",
     "https://www.nytimes.com/athletic/7834446/2026/12/03/sf-giants-brendan-cellucci-bullpen-construction/": "2026-12-03T21:40:27.191116+00:00",
@@ -275,39 +255,6 @@
     "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
   },
   "run_history": [
-    {
-      "discovered": 106,
-      "finished_at": "2026-12-02T14:02:39.726177+00:00",
-      "game_selection_reasons": {
-        "game_source_duplicates": 0,
-        "not_game_story": 132,
-        "quality_low": 1,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 1,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 32,
-        "deferred_for_breaking_news": 2,
-        "eligible": 8,
-        "missing_published": 3,
-        "quality_low": 11,
-        "selected": 2,
-        "stale": 76,
-        "story_already_posted": 5,
-        "story_duplicate": 1
-      },
-      "sources_failed": 2,
-      "sources_ok": 6,
-      "standalone_selected": 2,
-      "started_at": "2026-12-02T14:02:09.301935+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 106,
       "finished_at": "2026-12-02T17:41:57.169226+00:00",
@@ -2866,6 +2813,36 @@
       "sources_ok": 2,
       "standalone_selected": 0,
       "started_at": "2026-12-23T10:35:10.006226+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 25,
+      "finished_at": "2026-12-23T15:01:51.257343+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 145,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 24,
+        "deferred_for_breaking_news": 4,
+        "missing_published": 13,
+        "quality_low": 20,
+        "selected": 0,
+        "stale": 84
+      },
+      "sources_failed": 6,
+      "sources_ok": 2,
+      "standalone_selected": 0,
+      "started_at": "2026-12-23T15:01:26.736911+00:00",
       "status": "completed"
     }
   ]
