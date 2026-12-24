@@ -2,24 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "Alex Simon",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-12-03T02:48:06.253593+00:00",
-      "source": "SFGATE",
-      "title": "SF Giants confirm closure of on-site restaurant 58 Social",
-      "url": "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php"
-    },
-    {
-      "author": "Alex Pavlovic",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-12-03T02:48:08.567257+00:00",
-      "source": "NBC Sports Bay Area",
-      "title": "Where Giants' roster needs stand as MLB enters unclear waters with lockout",
-      "url": "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-mlb-lockout-analysis/1985077/"
-    },
-    {
       "author": "",
       "game_key": "",
       "kind": "standalone",
@@ -241,7 +223,6 @@
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/2027-spring-training-non-roster-invitees/1985600/": "2026-12-04T23:27:13.158724+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/bruce-bochy-dusty-baker-hall-of-fame-2/1986646/": "2026-12-08T05:18:33.686119+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/bruce-bochy-dusty-baker-hall-of-fame/1986272/": "2026-12-07T02:47:13.567299+00:00",
-    "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/buster-posey-mlb-lockout-analysis/1985077/": "2026-12-03T02:48:08.567257+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/new-york-yankees-minor-league-trade/1988530/": "2026-12-15T02:29:23.598739+00:00",
     "https://www.nbcsportsbayarea.com/mlb/san-francisco-giants/pride-night-uniform-hat-ban/1989818/": "2026-12-19T19:55:47.294112+00:00",
     "https://www.nytimes.com/athletic/7834446/2026/12/03/sf-giants-brendan-cellucci-bullpen-construction/": "2026-12-03T21:40:27.191116+00:00",
@@ -251,42 +232,9 @@
     "https://www.nytimes.com/athletic/7856296/2026/12/14/sf-giants-roster-projection-lockout/": "2026-12-14T15:58:23.596143+00:00",
     "https://www.nytimes.com/athletic/7870840/2026/12/17/sf-giants-jung-hoo-lee-trade-possibilities/": "2026-12-17T20:42:04.381564+00:00",
     "https://www.nytimes.com/athletic/7873957/2026/12/18/mlb-uniform-changes-ban-sf-giants-pride-night/": "2026-12-19T01:29:21.474730+00:00",
-    "https://www.sfgate.com/giants/article/giants-holiday-party-drag-show-22588316.php": "2026-12-19T01:29:20.406021+00:00",
-    "https://www.sfgate.com/giants/article/sf-giants-close-on-site-restaurant-22561483.php": "2026-12-03T02:48:06.253593+00:00"
+    "https://www.sfgate.com/giants/article/giants-holiday-party-drag-show-22588316.php": "2026-12-19T01:29:20.406021+00:00"
   },
   "run_history": [
-    {
-      "discovered": 105,
-      "finished_at": "2026-12-03T02:48:09.370239+00:00",
-      "game_selection_reasons": {
-        "game_source_duplicates": 0,
-        "not_game_story": 131,
-        "quality_low": 1,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 1,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 30,
-        "deferred_for_breaking_news": 2,
-        "eligible": 8,
-        "missing_published": 4,
-        "quality_low": 11,
-        "selected": 2,
-        "stale": 76,
-        "story_already_posted": 6
-      },
-      "sources_failed": 2,
-      "sources_ok": 6,
-      "standalone_selected": 2,
-      "started_at": "2026-12-03T02:47:50.141412+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 105,
       "finished_at": "2026-12-03T09:17:20.295168+00:00",
@@ -2841,6 +2789,36 @@
       "sources_ok": 2,
       "standalone_selected": 0,
       "started_at": "2026-12-23T21:26:55.661358+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 25,
+      "finished_at": "2026-12-24T02:50:50.735179+00:00",
+      "game_selection_reasons": {
+        "already_posted": 1,
+        "game_source_duplicates": 0,
+        "not_game_story": 145,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 1,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 22,
+        "deferred_for_breaking_news": 4,
+        "missing_published": 13,
+        "quality_low": 20,
+        "selected": 0,
+        "stale": 86
+      },
+      "sources_failed": 6,
+      "sources_ok": 2,
+      "standalone_selected": 0,
+      "started_at": "2026-12-24T02:50:41.766574+00:00",
       "status": "completed"
     }
   ]
