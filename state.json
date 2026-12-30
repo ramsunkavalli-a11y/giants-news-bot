@@ -147,38 +147,6 @@
   "run_history": [
     {
       "discovered": 108,
-      "finished_at": "2026-12-09T02:01:54.346510+00:00",
-      "game_selection_reasons": {
-        "already_posted": 1,
-        "game_source_duplicates": 0,
-        "not_game_story": 134,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 1,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 29,
-        "deferred_for_breaking_news": 4,
-        "eligible": 1,
-        "missing_published": 7,
-        "quality_low": 13,
-        "selected": 0,
-        "stale": 80,
-        "story_already_posted": 1
-      },
-      "sources_failed": 2,
-      "sources_ok": 6,
-      "standalone_selected": 0,
-      "started_at": "2026-12-09T02:01:18.034446+00:00",
-      "status": "completed"
-    },
-    {
-      "discovered": 108,
       "finished_at": "2026-12-09T06:55:46.882730+00:00",
       "game_selection_reasons": {
         "already_posted": 1,
@@ -2694,6 +2662,35 @@
       "sources_ok": 3,
       "standalone_selected": 0,
       "started_at": "2026-12-29T22:19:13.415624+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 35,
+      "finished_at": "2026-12-30T02:53:20.358757+00:00",
+      "game_selection_reasons": {
+        "game_source_duplicates": 0,
+        "not_game_story": 144,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 2,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 14,
+        "deferred_for_breaking_news": 3,
+        "missing_published": 12,
+        "quality_low": 20,
+        "selected": 0,
+        "stale": 95
+      },
+      "sources_failed": 5,
+      "sources_ok": 3,
+      "standalone_selected": 0,
+      "started_at": "2026-12-30T02:53:07.424420+00:00",
       "status": "completed"
     }
   ]
