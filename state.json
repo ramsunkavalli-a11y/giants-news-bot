@@ -126,6 +126,15 @@
       "source": "San Francisco Standard",
       "title": "The 8 people who will define Bay Area sports in 2027",
       "url": "https://sfstandard.com/2026/12/29/bay-area-sports-2027-shanahan-purdy-dunleavy/"
+    },
+    {
+      "author": "The Standard Staff",
+      "game_key": "",
+      "kind": "standalone",
+      "posted_at": "2026-12-30T15:24:16.433220+00:00",
+      "source": "San Francisco Standard",
+      "title": "Surprise retirements, title runs, and shakeups: Bold Bay Area sports predictions for 2027",
+      "url": "https://sfstandard.com/2026/12/30/bold-bay-area-sports-predictions-2027/"
     }
   ],
   "posted_urls": {
@@ -134,6 +143,7 @@
     "https://sfstandard.com/2026/12/15/sf-giants-2027-mlb-lockout-canceled-season/": "2026-12-15T16:08:38.351016+00:00",
     "https://sfstandard.com/2026/12/17/mlb-lockout-oracle-park-restaurants/": "2026-12-17T14:31:04.575754+00:00",
     "https://sfstandard.com/2026/12/29/bay-area-sports-2027-shanahan-purdy-dunleavy/": "2026-12-29T15:54:16.827225+00:00",
+    "https://sfstandard.com/2026/12/30/bold-bay-area-sports-predictions-2027/": "2026-12-30T15:24:16.433220+00:00",
     "https://www.mlb.com/giants/news/giants-all-time-best-third-basemen": "2026-12-28T17:08:36.222487+00:00",
     "https://www.mlb.com/giants/news/giants-all-time-top-second-basemen": "2026-12-21T23:13:03.568707+00:00",
     "https://www.mlb.com/giants/news/giants-best-homegrown-draft-picks": "2026-12-17T20:42:06.616068+00:00",
@@ -2688,6 +2698,36 @@
       "sources_ok": 3,
       "standalone_selected": 0,
       "started_at": "2026-12-30T10:59:49.038919+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 35,
+      "finished_at": "2026-12-30T15:24:17.236754+00:00",
+      "game_selection_reasons": {
+        "game_source_duplicates": 0,
+        "not_game_story": 144,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 2,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 14,
+        "deferred_for_breaking_news": 3,
+        "eligible": 1,
+        "missing_published": 12,
+        "quality_low": 20,
+        "selected": 1,
+        "stale": 94
+      },
+      "sources_failed": 5,
+      "sources_ok": 3,
+      "standalone_selected": 1,
+      "started_at": "2026-12-30T15:24:05.801071+00:00",
       "status": "completed"
     }
   ]
