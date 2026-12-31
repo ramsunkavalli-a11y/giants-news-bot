@@ -2,15 +2,6 @@
   "game_threads": {},
   "posted_stories": [
     {
-      "author": "Tim Kawakami",
-      "game_key": "",
-      "kind": "standalone",
-      "posted_at": "2026-12-10T18:39:51.056219+00:00",
-      "source": "San Francisco Standard",
-      "title": "Kawakami: Easy way to pick a side in MLB’s labor war — the one without John Fisher",
-      "url": "https://sfstandard.com/2026/12/10/john-fisher-mlb-lockout-las-vegas/"
-    },
-    {
       "author": "",
       "game_key": "",
       "kind": "standalone",
@@ -148,7 +139,6 @@
   ],
   "posted_urls": {
     "https://blogs.fangraphs.com/2027-zips-projections-san-francisco-giants/": "2026-12-16T18:11:59.535182+00:00",
-    "https://sfstandard.com/2026/12/10/john-fisher-mlb-lockout-las-vegas/": "2026-12-10T18:39:51.056219+00:00",
     "https://sfstandard.com/2026/12/15/sf-giants-2027-mlb-lockout-canceled-season/": "2026-12-15T16:08:38.351016+00:00",
     "https://sfstandard.com/2026/12/17/mlb-lockout-oracle-park-restaurants/": "2026-12-17T14:31:04.575754+00:00",
     "https://sfstandard.com/2026/12/29/bay-area-sports-2027-shanahan-purdy-dunleavy/": "2026-12-29T15:54:16.827225+00:00",
@@ -165,37 +155,6 @@
     "https://www.sfgate.com/giants/article/giants-holiday-party-drag-show-22588316.php": "2026-12-19T01:29:20.406021+00:00"
   },
   "run_history": [
-    {
-      "discovered": 96,
-      "finished_at": "2026-12-10T18:39:51.859395+00:00",
-      "game_selection_reasons": {
-        "already_posted": 1,
-        "game_source_duplicates": 0,
-        "not_game_story": 136,
-        "schedule_grounded_threads": 0,
-        "selected_game_stories": 0,
-        "selected_game_threads": 0,
-        "stale_game_story": 1,
-        "unrouted_game_stories": 0
-      },
-      "game_stories_selected": 0,
-      "game_threads_selected": 0,
-      "schedule_grounded_threads": 0,
-      "selection_reasons": {
-        "already_posted": 26,
-        "deferred_for_breaking_news": 5,
-        "eligible": 1,
-        "missing_published": 8,
-        "quality_low": 14,
-        "selected": 1,
-        "stale": 82
-      },
-      "sources_failed": 3,
-      "sources_ok": 5,
-      "standalone_selected": 1,
-      "started_at": "2026-12-10T18:39:35.567181+00:00",
-      "status": "completed"
-    },
     {
       "discovered": 96,
       "finished_at": "2026-12-11T00:29:39.854315+00:00",
@@ -2731,6 +2690,35 @@
       "sources_ok": 3,
       "standalone_selected": 1,
       "started_at": "2026-12-31T15:34:10.122188+00:00",
+      "status": "completed"
+    },
+    {
+      "discovered": 35,
+      "finished_at": "2026-12-31T22:03:16.200096+00:00",
+      "game_selection_reasons": {
+        "game_source_duplicates": 0,
+        "not_game_story": 144,
+        "schedule_grounded_threads": 0,
+        "selected_game_stories": 0,
+        "selected_game_threads": 0,
+        "stale_game_story": 2,
+        "unrouted_game_stories": 0
+      },
+      "game_stories_selected": 0,
+      "game_threads_selected": 0,
+      "schedule_grounded_threads": 0,
+      "selection_reasons": {
+        "already_posted": 15,
+        "deferred_for_breaking_news": 3,
+        "missing_published": 12,
+        "quality_low": 20,
+        "selected": 0,
+        "stale": 94
+      },
+      "sources_failed": 5,
+      "sources_ok": 3,
+      "standalone_selected": 0,
+      "started_at": "2026-12-31T22:03:00.839669+00:00",
       "status": "completed"
     }
   ]
